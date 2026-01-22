@@ -1,4 +1,4 @@
-# Solidity-Advance-projects
+# Solidity-Advanced-projects
 
 A collection of my **solutions** to advanced SpeedRunEthereum (Scaffold-ETH 2) challenges—focused on smart contract logic (and minimal supporting code where required).
 
